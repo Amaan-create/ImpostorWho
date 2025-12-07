@@ -1,0 +1,25 @@
+@import "./styles/fonts.css";
+@import "tailwindcss";
+
+/* Tailwind v4 theme tokens */
+@theme {
+  --color-primary: #E2852E;
+  --color-accent: #F5C857;
+  --color-highlight: #FFEE91;
+  --color-soft: #ABE0F0;
+
+  --font-display: "Poppins", system-ui, sans-serif;
+  --radius-card: 1.25rem;
+}
+
+/* Global layout */
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  font-family: var(--font-display);
+  background-color: var(--color-soft);
+}
